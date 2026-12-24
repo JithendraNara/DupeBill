@@ -1,5 +1,5 @@
 {
-  "name": "netsuite-duplicate-bill-detection",
+  "name": "dupebill",
   "version": "1.0.0",
   "description": "SuiteScript 2.1 project that finds duplicate NetSuite vendor bills",
   "scripts": {

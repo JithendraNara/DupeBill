@@ -1,4 +1,4 @@
-# Duplicate vendor bill detection
+# DupeBill
 
 Flags NetSuite vendor bills that look like they were entered twice, so accounting can check them before both get paid.
 
