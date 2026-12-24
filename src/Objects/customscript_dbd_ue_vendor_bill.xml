@@ -1,0 +1,14 @@
+<usereventscript scriptid="customscript_dbd_ue_vendor_bill">
+  <name>DBD Check Vendor Bill</name>
+  <description>Flags a vendor bill that matches an earlier bill.</description>
+  <scriptfile>[/SuiteScripts/duplicate_bill_detection/dbd_ue_vendor_bill.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_dbd_ue_vendor_bill">
+      <recordtype>VENDORBILL</recordtype>
+      <status>TESTING</status>
+      <isdeployed>T</isdeployed>
+      <allroles>T</allroles>
+      <loglevel>AUDIT</loglevel>
+    </scriptdeployment>
+  </scriptdeployments>
+</usereventscript>

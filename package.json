@@ -1,0 +1,22 @@
+{
+  "name": "netsuite-duplicate-bill-detection",
+  "version": "1.0.0",
+  "description": "SuiteScript 2.1 project that finds duplicate NetSuite vendor bills",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@oracle/suitecloud-unit-testing": "^1.9.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jest": "^30.5.2"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true,
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+<suitelet scriptid="customscript_dbd_sl_review">
+  <name>DBD Review Duplicates</name>
+  <description>Lists flagged vendor bills for review.</description>
+  <scriptfile>[/SuiteScripts/duplicate_bill_detection/dbd_sl_review.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_dbd_sl_review">
+      <title>DBD Review Duplicates</title>
+      <status>TESTING</status>
+      <isdeployed>T</isdeployed>
+      <isonline>F</isonline>
+      <loglevel>AUDIT</loglevel>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>

@@ -1,0 +1,13 @@
+<mapreducescript scriptid="customscript_dbd_mr_scan_bills">
+  <name>DBD Scan Vendor Bills</name>
+  <description>Checks all vendor bills for duplicates.</description>
+  <scriptfile>[/SuiteScripts/duplicate_bill_detection/dbd_mr_scan_bills.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_dbd_mr_scan_bills">
+      <title>DBD Scan Vendor Bills</title>
+      <status>NOTSCHEDULED</status>
+      <isdeployed>T</isdeployed>
+      <loglevel>AUDIT</loglevel>
+    </scriptdeployment>
+  </scriptdeployments>
+</mapreducescript>

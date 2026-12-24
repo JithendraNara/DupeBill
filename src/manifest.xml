@@ -1,0 +1,11 @@
+<manifest projecttype="ACCOUNTCUSTOMIZATION">
+  <projectname>Duplicate Bill Detection</projectname>
+  <frameworkversion>1.0</frameworkversion>
+  <dependencies>
+    <features>
+      <feature required="true">SERVERSIDESCRIPTING</feature>
+      <feature required="true">PAYABLES</feature>
+      <feature required="true">MULTICURRENCY</feature>
+    </features>
+  </dependencies>
+</manifest>

@@ -1,0 +1,8 @@
+<transactionbodycustomfield scriptid="custbody_dbd_cleared_matches">
+  <label>Cleared Duplicate Matches</label>
+  <help>Internal IDs of matching bills that a reviewer marked as not duplicates.</help>
+  <fieldtype>TEXTAREA</fieldtype>
+  <displaytype>LOCKED</displaytype>
+  <storevalue>T</storevalue>
+  <bodypurchase>T</bodypurchase>
+</transactionbodycustomfield>

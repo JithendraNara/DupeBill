@@ -1,0 +1,8 @@
+<transactionbodycustomfield scriptid="custbody_dbd_open_matches">
+  <label>Possible Duplicate Of</label>
+  <help>Internal IDs of earlier bills with the same vendor, currency, amount and reference number.</help>
+  <fieldtype>TEXTAREA</fieldtype>
+  <displaytype>LOCKED</displaytype>
+  <storevalue>T</storevalue>
+  <bodypurchase>T</bodypurchase>
+</transactionbodycustomfield>
